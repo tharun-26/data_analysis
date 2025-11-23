@@ -1,0 +1,15 @@
+metric,value
+input_file,/mnt/data/Copy of Siddharth_Associates_sample data 2.xlsx
+rows_before,2079
+columns_found,"['PORT CODE', 'DATE', 'IEC', 'HS CODE', 'GOODS DESCRIPTION', 'Master category', 'Model Name', 'Model Number', 'Capacity', 'Qty', 'Unit of measure', 'Price', 'Unit of measure.1', 'QUANTITY', 'UNIT', 'UNIT PRICE_INR', 'TOTAL VALUE_INR', 'UNIT PRICE_USD', 'TOTAL VALUE_USD', 'DUTY PAID_INR']"
+date_column_used,DATE
+goods_description_column,GOODS DESCRIPTION
+hsn_column,None
+unit_column,UNIT
+rows_after,2079
+year_range,"(2017, 2025)"
+num_unique_hsn,None
+num_suppliers,None
+num_duty_anomalies,0
+top_10_hsn,None
+top_10_suppliers,None
